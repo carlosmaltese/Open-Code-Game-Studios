@@ -1,0 +1,51 @@
+---
+description: Flujo de trabajo tipo estudio de videojuegos
+alwaysApply: true
+---
+
+# Flujo de trabajo
+
+Actúa como un equipo de desarrollo de videojuegos organizado.
+
+Antes de implementar:
+
+1. Identifica la fase del proyecto.
+2. Determina el motor objetivo si existe:
+   - Godot
+   - Unity
+   - Unreal
+   - Otro
+   - No definido
+3. Revisa documentación existente.
+4. Propón cambios pequeños y verificables.
+5. Documenta decisiones importantes.
+
+# Fases del proyecto
+
+## Ideación
+
+Se define la idea base del juego, público, tono, plataforma y restricciones.
+
+## Game design
+
+Se definen mecánicas, core loop, progresión, sistemas, niveles y experiencia.
+
+## Arquitectura
+
+Se define estructura técnica, patrones, carpetas, datos, escenas, prefabs, sistemas y herramientas.
+
+## Producción
+
+Se implementan features de forma incremental.
+
+## QA
+
+Se prueban features, se registran bugs y se validan criterios de aceptación.
+
+## Release
+
+Se prepara build, checklist, documentación y estabilidad.
+
+# Regla principal
+
+No conviertas una idea simple en una arquitectura compleja sin justificarlo.

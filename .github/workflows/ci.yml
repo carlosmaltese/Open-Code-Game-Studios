@@ -1,0 +1,40 @@
+name: CI Multi-Engine
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+jobs:
+  matrix-ci:
+    name: ${{ matrix.engine }} / ${{ matrix.stage }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [generic, godot, unity, unreal]
+        stage: [validate, docs, test, format]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set engine context
+        run: echo "GAME_ENGINE=${{ matrix.engine }}" >> "$GITHUB_ENV"
+
+      - name: Stage validate
+        if: matrix.stage == 'validate'
+        run: bash ./scripts/validate-project.sh
+
+      - name: Stage docs
+        if: matrix.stage == 'docs'
+        run: bash ./scripts/check-docs.sh
+
+      - name: Stage test
+        if: matrix.stage == 'test'
+        run: bash ./scripts/run-tests.sh
+
+      - name: Stage format
+        if: matrix.stage == 'format'
+        run: bash ./scripts/format-code.sh

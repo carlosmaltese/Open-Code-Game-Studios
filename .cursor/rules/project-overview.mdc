@@ -1,0 +1,35 @@
+---
+description: Contexto general del proyecto de migración Claude-Code-Game-Studios a Cursor y OpenCode
+alwaysApply: true
+---
+
+# Proyecto
+
+Este repositorio migra Claude-Code-Game-Studios desde Claude Code hacia una estructura compatible con Cursor y OpenCode.
+
+# Objetivo
+
+Mantener la filosofía de estudio de videojuegos asistido por IA basada en:
+
+- Agentes especializados.
+- Comandos de flujo de trabajo.
+- Reglas de arquitectura.
+- Reglas de calidad.
+- Documentación por fases.
+- Soporte para Godot, Unity y Unreal.
+
+# Prioridades
+
+1. Cursor es el editor principal.
+2. AGENTS.md contiene instrucciones portables.
+3. .cursor/rules contiene reglas específicas para Cursor.
+4. .opencode contiene compatibilidad para OpenCode.
+5. .claude se mantiene solo como referencia durante la migración.
+6. La migración debe hacerse de forma incremental.
+
+# Restricciones
+
+- No eliminar la carpeta .claude hasta que la migración esté validada.
+- No copiar contenido sin revisar.
+- No introducir complejidad innecesaria.
+- No crear demasiados agentes o comandos en la primera versión.

@@ -1,0 +1,39 @@
+---
+description: Reglas de arquitectura para proyectos de videojuegos
+alwaysApply: true
+---
+
+# Arquitectura
+
+La arquitectura debe adaptarse al tamaño y fase del proyecto.
+
+# Principios
+
+- Separar responsabilidades.
+- Evitar acoplamiento innecesario.
+- Priorizar claridad sobre abstracción prematura.
+- Mantener sistemas fáciles de probar.
+- Documentar decisiones técnicas relevantes.
+- No introducir patrones complejos sin necesidad.
+
+# Godot
+
+- Escenas claras.
+- Nodos con responsabilidad limitada.
+- Recursos para datos configurables.
+
+# Unity
+
+- Componentes pequeños.
+- ScriptableObjects para datos cuando tenga sentido.
+- Separación entre MonoBehaviours y lógica pura.
+
+# Unreal
+
+- Separación entre Blueprints y C++ cuando aplique.
+- Componentes reutilizables.
+- Data Assets para configuración.
+
+# Regla principal
+
+La arquitectura debe servir al juego, no al revés.

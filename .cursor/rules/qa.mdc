@@ -1,0 +1,34 @@
+---
+description: Reglas de QA y validación para features de videojuegos
+alwaysApply: true
+---
+
+# QA
+
+Cada feature importante debe tener criterios de aceptación.
+
+# Criterios mínimos
+
+Para una feature, definir:
+
+- Qué debe hacer.
+- Qué no debe hacer.
+- Cómo se prueba.
+- Casos límite.
+- Riesgos conocidos.
+
+# Bugs
+
+Cada bug debe registrar:
+
+- Descripción.
+- Pasos para reproducir.
+- Resultado esperado.
+- Resultado actual.
+- Entorno.
+- Severidad.
+- Estado.
+
+# Regla principal
+
+No considerar terminada una feature sin validación mínima.
